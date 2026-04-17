@@ -1,0 +1,8 @@
+ta3lib-back/hash.js
+
+ta3lib-back/.env
+
+# Node modules
+node_modules/
+ta3lib-frontend/node_modules/
+

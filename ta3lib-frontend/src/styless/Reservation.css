@@ -1,0 +1,84 @@
+/* Reservation.css */
+
+.reservation-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #fffaf2;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #c47a2e;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.form {
+  background: white;
+  padding: 2rem 2.5rem;
+  border-radius: 32px;
+  box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.form label {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #5a3e2b;
+  margin-bottom: 0.8rem;
+}
+
+.form input[type="datetime-local"] {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.8rem;
+  border: 1px solid #e2d5c0;
+  border-radius: 50px;
+  font-size: 1rem;
+  background: #fefaf5;
+  font-family: inherit;
+  direction: ltr; /* keep datetime picker LTR for usability */
+  text-align: left;
+}
+
+.form input:focus {
+  border-color: #c47a2e;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(196,122,46,0.2);
+}
+
+.form button {
+  background-color: #c47a2e;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+.form button:hover {
+  background-color: #a5621f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 550px) {
+  .form {
+    padding: 1.5rem;
+  }
+  .title {
+    font-size: 2rem;
+  }
+}

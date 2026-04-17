@@ -1,0 +1,86 @@
+/* login.css */
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fef7e8;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-form {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  direction: rtl;
+}
+
+.login-form h2 {
+  color: #c47a2e;
+  margin-bottom: 1.8rem;
+  font-size: 1.8rem;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  margin-bottom: 1.2rem;
+  border: 1px solid #e2d5c0;
+  border-radius: 50px;
+  font-size: 1rem;
+  background: #fefaf5;
+  transition: 0.2s;
+  outline: none;
+  font-family: inherit;
+  text-align: right;
+}
+
+.login-form input:focus {
+  border-color: #c47a2e;
+  box-shadow: 0 0 0 2px rgba(196,122,46,0.2);
+}
+
+.login-form button {
+  width: 100%;
+  background-color: #c47a2e;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 0.5rem;
+}
+
+.login-form button:hover:not(:disabled) {
+  background-color: #a5621f;
+  transform: translateY(-1px);
+}
+
+.login-form button:disabled {
+  background-color: #d9b68c;
+  cursor: not-allowed;
+}
+
+.error {
+  color: #d9534f;
+  background: #fdeded;
+  padding: 0.5rem;
+  border-radius: 12px;
+  margin-top: 1rem;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  .login-form {
+    padding: 1.5rem;
+  }
+}
