@@ -10,7 +10,7 @@ const Reservation = () => {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5400/api/allpoin/appoin", {
+      const res = await fetch("https://ta3lib.onrender.com/api/allpoin/appoin", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

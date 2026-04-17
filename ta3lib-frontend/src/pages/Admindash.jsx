@@ -21,13 +21,13 @@ const handleLogout = () => {
     const fetchData = async () => {
       try {
        const [usersRes, appRes] = await Promise.all([
-  fetch("http://localhost:5400/api/allpoin/getusers", {
+  fetch("https://ta3lib.onrender.com/api/allpoin/getusers", {
     headers: {
       Authorization: `Bearer ${token}`,
     },
   }),
 
-  fetch("http://localhost:5400/api/allpoin/getallapoi", {
+  fetch("https://ta3lib.onrender.com/api/allpoin/getallapoi", {
     headers: {
       Authorization: `Bearer ${token}`,
     },
@@ -52,7 +52,7 @@ const handleLogout = () => {
     const token = localStorage.getItem("token");
 
     const res = await fetch(
-      `http://localhost:5400/api/allpoin/deleteuser/${userId}`,
+      `https://ta3lib.onrender.com/api/allpoin/deleteuser/${userId}`,
       {
         method: "DELETE",
         headers: {
